@@ -24,7 +24,7 @@ Xu Zeyu, based in Wuhan, China. Microsoft MVP (AI Platform), Huawei Cloud Develo
 
 <picture>  
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xuzeyu91/xuzeyu91/main/assets/stats-dark.svg">  
-  <img src="assets/stats-light.svg" width="100%" alt="4.8k+ stars across flagship projects, 123 public repos, 210 followers, 9 years building in public">  
+  <img src="assets/stats-light.svg" width="100%" alt="5.5k+ stars across public projects, 126 public repos, 213 followers, 9 years building in public">  
 </picture>
 
 ---
@@ -44,11 +44,11 @@ Xu Zeyu, based in Wuhan, China. Microsoft MVP (AI Platform), Huawei Cloud Develo
 
 | Project                                                                      | 说明 / Description                     | Stack                                    |         ★ |
 | :--------------------------------------------------------------------------- | :----------------------------------- | :--------------------------------------- | --------: |
-| [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) | 工业级一站式 AI 短剧 / 漫剧导演平台                | Script → Asset → Keyframe                | **2,446** |
-| [AntSK](https://github.com/shuyu-labs/AntSK)                                 | 可完全离线运行的 AI 知识库 / Agent              | .NET 9 · Semantic Kernel · Kernel Memory | **1,330** |
-| [transwork](https://github.com/shuyu-labs/transwork)                         | 企业级桌面 AI Agent 工作台                   | Shell · Agent Skills                     |   **287** |
-| [WebCode](https://github.com/shuyu-labs/WebCode)                             | 浏览器里远程跑 Claude Code / Codex 的编码平台    | C# · Web CLI                             |   **277** |
-| [Windows-MCP.Net](https://github.com/shuyu-labs/Windows-MCP.Net)             | 让 AI 助手操作 Windows 桌面的 MCP Server     | C# · MCP                                 |   **240** |
+| [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) | 工业级一站式 AI 短剧 / 漫剧导演平台                | Script → Asset → Keyframe                | **2,506** |
+| [AntSK](https://github.com/shuyu-labs/AntSK)                                 | 可完全离线运行的 AI 知识库 / Agent              | .NET 9 · Semantic Kernel · Kernel Memory | **1,332** |
+| [transwork](https://github.com/shuyu-labs/transwork)                         | 企业级桌面 AI Agent 工作台                   | Shell · Agent Skills                     |   **267** |
+| [WebCode](https://github.com/shuyu-labs/WebCode)                             | 浏览器里远程跑 Claude Code / Codex 的编码平台    | C# · Web CLI                             |   **278** |
+| [Windows-MCP.Net](https://github.com/shuyu-labs/Windows-MCP.Net)             | 让 AI 助手操作 Windows 桌面的 MCP Server     | C# · MCP                                 |   **239** |
 | [GraphRag.Net](https://github.com/shuyu-labs/GraphRag.Net)                   | 基于 Semantic Kernel 的 .NET 版 GraphRAG | C# · NuGet                               |   **230** |
 
 <sub>更多项目见 [shuyu-labs](https://github.com/shuyu-labs) 与 [xuzeyu91/repositories](https://github.com/xuzeyu91?tab=repositories) / More at shuyu-labs and my repositories.</sub>
